@@ -1,7 +1,7 @@
-## Prerequisites
+### Prerequisites
 
 TODO
 
-## Installation and Workspace Configuration
+### Installation and Workspace Configuration
 
 TODO
