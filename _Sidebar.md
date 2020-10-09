@@ -16,9 +16,6 @@
 
 ### [[Extending ROXANNE|Extending ROXANNE]]
 
-* [[Platform Layer|Platform Layer]]
-
-* [[Solving Layer|Solving Layer]]
 
  
 
