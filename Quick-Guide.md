@@ -12,6 +12,6 @@
 
 ## Additional resources
 
-Check the Wiki for more details or visit [ROXANNE | ROSJava Website](https://pstlab.github.io/roxanne_rosjava/).
+For more details or visit [ROXANNE | ROSJava Website](https://pstlab.github.io/roxanne_rosjava/).
 
 
