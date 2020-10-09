@@ -1,15 +1,14 @@
-# ROXANNE Acting Node
 
 TODO
 
-## Goal-oriented Agent Configuration
+### Goal-oriented Agent Configuration
 
 TODO
 
-## Input and Output Topics
+### Input and Output Topics
 
 TODO
 
-## Running the acting node
+### Running the acting node
 
 TODO
