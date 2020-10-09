@@ -2,6 +2,12 @@ TODO
 
 
 
-## Running the acting node
+### Running the acting node
 
-## Running the deliberative service
+TODO
+
+
+### Running the deliberative service
+
+TODO
+
