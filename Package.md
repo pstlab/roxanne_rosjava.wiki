@@ -2,7 +2,7 @@ ROXANNE framework is organized as a **Layered Architecture** in order to support
 
 
 
-## Representation Layer
+### Representation Layer
 
 The **Representation Layer** is in charge of providing timeline-based representation and reasoning functionalities. Twop bottom components realize primitive functionalities necessary to represent and check the consistency of data and constraints encapsulated by a timeline-based plan. 
 
@@ -16,13 +16,13 @@ An example is the **State Variable** component which represents the possible tem
 
 Then, the component “Plan Database” represents the “Facade element” providing other architectural layers with all the manipulation functionalities necessary to refine and manage timeline-based plans at planning and execution level.
 
-## Deliberative Layer
+### Deliberative Layer
 
 The **Deliberative Layer** is in charge of providing timeline-based planning functionalities. It realizes a modular architecture to facilitate the composing and design of timeline-based planners. The element “Hierarchy and Decomposition Graph” analyzes domain knowledge to infer information useful at solving level like e.g., domain hierarchy or the possible decompositions of plan goals. 
 
 The elements “Strategy”, “Heuristics” and “Solver” encapsulate specific logic to manage respectively the search space of a planner, the selection of flaws of a plan database and the general structure of the solving procedure and its backtracking policy. On top of these elements a (timeline-based) planner is the result of the composition of one or more of these elements. In this way, the actual behavior of a planner can be easily extended/enhanced by introducing new strategies and heuristics or by changing the structure and behavior of the solving approach.
 
-## Executive Layer
+### Executive Layer
 
 TODO
 
